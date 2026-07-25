@@ -1,0 +1,10 @@
+{
+  "name": "SOC Academy",
+  "short_name": "SOC Academy",
+  "description": "Formazione pratica per entrare e crescere in un Security Operations Center.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#f4f7fb",
+  "icons": [{"src":"assets/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
